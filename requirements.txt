@@ -1,0 +1,23 @@
+# Minimal requirements for a RAG chatbot
+# - Keep versions conservative to reduce dependency conflicts.
+# - Do NOT put API keys here. Use environment variables or a secrets manager.
+
+langchain>=0.0.200,<1.0.0
+langgraph>=0.1.0,<1.0.0
+chromadb>=0.3.22,<0.4.0
+fastapi>=0.85.0,<1.0.0
+pydantic>=1.10.0,<2.1
+uvicorn[standard]>=0.17.0,<1.0.0
+
+# Google Gemini / Generative AI SDK - package name may vary by provider release.
+# Replace or pin to the official SDK your integration requires. Example placeholder:
+google-generative-ai>=0.1.0,<1.0.0
+
+# Optional but commonly required for Google auth+requests
+google-auth>=2.0.0,<3.0.0
+requests>=2.28.0,<3.0.0
+
+# Small helpful utilities (kept minimal)
+python-dotenv>=0.21.0,<1.0.0
+
+# If you prefer exact pins after testing, replace ranges with exact versions
